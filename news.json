@@ -1,10 +1,10 @@
 {
- "date": "2026-11-28",
- "label": "2026年11月28日（土）",
+ "date": "2026-11-29",
+ "label": "2026年11月29日（日）",
  "headline": [
-  "日経平均は1,211円高の5万8,711円と大幅続伸。アドバンテストと東エレクの2銘柄で約555円を押し上げ、AI・半導体株への買い戻しが鮮明に",
-  "休場明けの米国株も反発し、S&P500は1.6%高、ナスダックは2.3%高。アンソロピック株は11%高の91.88ドルで公開価格83ドルを回復",
-  "関文科相の問責決議案は120対124の4票差で否決。週明けから参院で消費税減税法案の審議が再開へ"
+  "日経平均は週間で2,274円（4.0%）高の5万8,711円。来週はフアンCEOの米議会公聴会、12/4の米雇用統計、12/8〜9のFOMCが焦点",
+  "監査意見不表明・レビュー結論不表明の上場会社は今年9社で、2021年以降で最多。11月下旬も監査法人交代の開示が続く",
+  "政府はAI推進法を改正し、AI開発企業への罰則を設ける方向。NHK世論調査では生成AIが「犯罪に悪用される」との不安が73%"
  ],
  "markets": [
   {
@@ -29,197 +29,179 @@
    "value": "—"
   },
   {
-   "chg": "+0.33円",
-   "dir": 1,
+   "chg": "-0.03円",
+   "dir": 0,
    "name": "ドル円",
-   "note": "11/27 NY終値",
-   "value": "159.60"
+   "note": "週末",
+   "value": "159.57"
   }
  ],
  "picks": [
-  "20261128-anthropic",
-  "20261128-nvidia-alice",
-  "20261128-nvidia-sea"
+  "20261129-nvidia-hearing",
+  "20261129-tepco",
+  "20261129-nikkei-week"
  ],
  "items": [
   {
-   "id": "20261128-nikkei",
+   "id": "20261129-nikkei-week",
    "cat": "経済・市場",
    "imp": 3,
-   "title": "日経平均は1,211円高の5万8,711円と大幅続伸、半導体の主力株が相場をけん引",
+   "title": "日経平均は週間4%高の5万8,711円、AI・半導体株の買い戻しで急反発",
    "summary": "",
-   "url": "https://www.zaikei.co.jp/article/20261127/879481.html",
-   "source": "財経新聞"
+   "url": "https://jp.investing.com/news/forex-news/article-1772498",
+   "source": "Investing.com（フィスコ）"
   },
   {
-   "id": "20261128-usmarket",
+   "id": "20261129-blackfriday",
    "cat": "経済・市場",
-   "imp": 3,
-   "title": "休場明けの米国株は反発、S&P500は1.6%高　ナスダックは2.3%高",
+   "imp": 2,
+   "title": "米ブラックフライデーのネット売上は130億ドル超の見通し、予想を上回るペース",
    "summary": "",
-   "url": "https://fx.minkabu.jp/news/385649",
-   "source": "みんかぶFX"
+   "url": "https://jp.investing.com/news/stock-market-news/article-1772452",
+   "source": "Investing.com"
   },
   {
-   "id": "20261128-tokyo-cpi",
+   "id": "20261129-next-week",
    "cat": "為替・金利",
    "imp": 2,
-   "title": "東京都区部のコアCPIは2.9%上昇、電気・ガス補助の終了で伸びが拡大",
+   "title": "ドル円は159円台後半で越週、来週は米雇用統計とFOMCを控える",
    "summary": "",
-   "url": "https://www.nikkei.com/article/DGXZQOUA174MJ0X11C26A1000000/",
-   "source": "日本経済新聞"
+   "url": "https://jp.investing.com/news/forex-news/article-1772496",
+   "source": "Investing.com（フィスコ）"
   },
   {
-   "id": "20261128-usdjpy",
-   "cat": "為替・金利",
-   "imp": 2,
-   "title": "ドル円は159円60銭で引け、米長期金利の上昇でドル買い",
-   "summary": "",
-   "url": "https://www.zaikei.co.jp/article/20261128/879546.html",
-   "source": "財経新聞"
-  },
-  {
-   "id": "20261128-anthropic",
-   "cat": "AI・テック",
+   "id": "20261129-nvidia-hearing",
+   "cat": "企業",
    "imp": 3,
-   "title": "アンソロピック株は11%高の91.88ドル、公開価格83ドルを3日ぶりに回復",
+   "title": "エヌビディアのフアンCEO、来週は米下院・上院で相次ぎ公聴会へ",
    "summary": "",
-   "url": "https://stockanalysis.com/news/anthropic-jumps-11-percent-back-above-ipo-price/",
-   "source": "StockAnalysis"
+   "url": "https://jp.investing.com/news/forex-news/article-1772496",
+   "source": "Investing.com（フィスコ）"
   },
   {
-   "id": "20261128-sakana-defense",
-   "cat": "AI・テック",
+   "id": "20261129-tepco",
+   "cat": "企業",
    "imp": 2,
-   "title": "Sakana AIが防衛・インテリジェンス向けの新会社を設立、人員と機密情報は国内に限定",
+   "title": "東電、資本提携の交渉相手に「株式を売る時は国の了承が必要」と条件提示",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82640",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82791",
    "source": "NHK"
   },
   {
-   "id": "20261128-nvidia-sea",
-   "cat": "企業",
+   "id": "20261129-disclaimer",
+   "cat": "会計・監査",
    "imp": 3,
-   "title": "エヌビディア、東南アジア4カ国へのAIサーバー出荷停止をパートナーに指示とFT報道",
+   "title": "意見不表明・結論不表明の上場会社は今年9社、2021年以降で最多",
    "summary": "",
-   "url": "https://www.gizmodo.jp/article/2611-nvidia-southeast-asia-ai-chip-ban/",
-   "source": "ギズモード・ジャパン"
+   "url": "https://www.yasuda-cpa-office.com/post/post-20261116-01",
+   "source": "安田公認会計士事務所"
   },
   {
-   "id": "20261128-nvidia-alice",
-   "cat": "企業",
+   "id": "20261129-auditor-change",
+   "cat": "会計・監査",
    "imp": 2,
-   "title": "エヌビディアの最新AIラック、アリス・フアン氏に関係する上海のデータセンターに設置とブルームバーグ報道",
+   "title": "11月下旬も監査法人の交代が続く、コシダカHDはひびきからトーマツへ",
    "summary": "",
-   "url": "https://www.nikkei.com/article/DGXZQOGN27BWO0X21C26A1000000/",
-   "source": "日本経済新聞"
+   "url": "https://j-lic.com/change-in-auditors",
+   "source": "J-LIC"
   },
   {
-   "id": "20261128-terra-drone",
-   "cat": "企業",
-   "imp": 2,
-   "title": "テラドローンがストップ高、防衛装備庁向け迎撃ドローンの納品を完了",
+   "id": "20261129-ai-law",
+   "cat": "AI・テック",
+   "imp": 3,
+   "title": "AI推進法を改正し罰則を新設へ、安全対策が足りない開発企業が対象",
    "summary": "",
-   "url": "https://www.zaikei.co.jp/article/20261127/879466.html",
-   "source": "財経新聞"
+   "url": "https://www.sbbit.jp/article/cont1/188311",
+   "source": "ビジネス+IT"
   },
   {
-   "id": "20261128-pepabo",
-   "cat": "企業",
+   "id": "20261129-ai-poll",
+   "cat": "AI・テック",
    "imp": 1,
-   "title": "GMOペパボに不正アクセス、51万件超の利用者情報が流出　一部パスワードも",
+   "title": "生成AIへの不安、「犯罪に悪用される」が73%　NHK世論調査",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82789",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82786",
    "source": "NHK"
   },
   {
-   "id": "20261128-tokiair",
-   "cat": "会計・監査",
-   "imp": 3,
-   "title": "トキエアの繰延資産31億円が新潟県議会で議論に、「償却すれば債務超過が膨らむ」",
-   "summary": "",
-   "url": "https://www.uxtv.co.jp/ux-news/20261126-ux-019/",
-   "source": "UX新潟テレビ21"
-  },
-  {
-   "id": "20261128-ifiar-pe",
-   "cat": "会計・監査",
-   "imp": 2,
-   "title": "IFIARが監査法人へのPE投資などのリスクを整理、金融庁が概要の仮訳を公表",
-   "summary": "",
-   "url": "https://www.fsa.go.jp/ifiar/20261127.html",
-   "source": "金融庁"
-  },
-  {
-   "id": "20261128-tokai-tv",
-   "cat": "会計・監査",
-   "imp": 2,
-   "title": "東海テレビが約2億4,000万円の所得隠しを指摘される、CM制作の外注費を水増し",
-   "summary": "",
-   "url": "https://www.chunichi.co.jp/article/1344442",
-   "source": "中日新聞"
-  },
-  {
-   "id": "20261128-auditor-change",
-   "cat": "会計・監査",
+   "id": "20261129-gpt62-billing",
+   "cat": "AI・テック",
    "imp": 1,
-   "title": "デジタルプラスが会計監査人をPwCからRSM清和監査法人に交代へ",
+   "title": "OpenAI、GPT-6.2の課金設定の誤りを修正　実際に使える量は減る",
    "summary": "",
-   "url": "https://kaikeinews.hatenablog.com/",
-   "source": "会計ニュース・コレクター"
+   "url": "https://note.com/hirokimiyano/n/n87a978ec6946",
+   "source": "note"
   },
   {
-   "id": "20261128-censure",
+   "id": "20261129-match-act",
+   "cat": "国際",
+   "imp": 2,
+   "title": "米国の半導体装置の輸出規制強化法案、オランダが「自国には適用しないで」",
+   "summary": "",
+   "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908w9jb.html",
+   "source": "新浪新聞"
+  },
+  {
+   "id": "20261129-politics",
    "cat": "政治",
    "imp": 2,
-   "title": "関文科相の問責決議案、賛成120・反対124の4票差で否決",
+   "title": "問責否決で与党は消費税減税法案の成立へ、野党は疑惑追及を続ける構え",
    "summary": "",
-   "url": "https://www.nikkei.com/article/DGXZQOUA270RH0X21C26A1000000/",
-   "source": "日本経済新聞"
-  },
-  {
-   "id": "20261128-kuwait",
-   "cat": "国際",
-   "imp": 2,
-   "title": "クウェートでドローン攻撃、イタリア人技術者2人が死亡　イランは関与を否定",
-   "summary": "",
-   "url": "https://www.afpbb.com/articles/-/3664400",
-   "source": "AFPBB News"
-  },
-  {
-   "id": "20261128-ecb",
-   "cat": "国際",
-   "imp": 2,
-   "title": "ECBの次期総裁にスペインのデコス氏、EU首脳が合意",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82180",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82805",
    "source": "NHK"
   },
   {
-   "id": "20261128-europe-soccer",
+   "id": "20261129-tpp",
+   "cat": "国際",
+   "imp": 2,
+   "title": "TPPの支援事務所を日本に設置、UAEなど3カ国と加盟交渉を始める",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82819",
+   "source": "NHK"
+  },
+  {
+   "id": "20261129-taiwan",
+   "cat": "国際",
+   "imp": 2,
+   "title": "台湾の統一地方選挙、台北市長選は国民党の現職・蒋万安氏が勝利宣言",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261128de83073",
+   "source": "NHK"
+  },
+  {
+   "id": "20261129-crimea",
+   "cat": "国際",
+   "imp": 1,
+   "title": "ウクライナがクリミア橋の完全破壊を計画と英紙報道",
+   "summary": "",
+   "url": "https://www.kanaloco.jp/news/international/article-1324476.html",
+   "source": "神奈川新聞（共同通信）"
+  },
+  {
+   "id": "20261129-nhk-trophy",
+   "cat": "スポーツ",
+   "imp": 2,
+   "title": "フィギュアNHK杯、マリニンが300点超えで初優勝　千葉百音は2位",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82900",
+   "source": "NHK"
+  },
+  {
+   "id": "20261129-j1",
    "cat": "スポーツ",
    "imp": 1,
-   "title": "欧州カンファレンスリーグで新川志音が初ゴール、鈴木唯人は今季初アシスト",
+   "title": "J1第17節、柏が広島との直接対決を逆転で制して2位に浮上",
    "summary": "",
-   "url": "https://www.soccer-king.jp/news/world/el/20261127/2231943.html",
+   "url": "https://www.soccer-king.jp/news/japan/jl/20261128/2232332.html",
    "source": "サッカーキング"
   },
   {
-   "id": "20261128-bullying",
-   "cat": "社会",
-   "imp": 2,
-   "title": "学校のいじめが79万件超で5年連続の過去最多、「性的いじめ」は初調査で8,000件超",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82139",
-   "source": "NHK"
-  },
-  {
-   "id": "20261128-hokkaido-shinkansen",
+   "id": "20261129-boar",
    "cat": "社会",
    "imp": 1,
-   "title": "北海道新幹線の札幌延伸、事業費が約1兆900億円増える見通し",
+   "title": "静岡市の住宅街でイノシシが店のガラスを割り、7人にけが",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82748",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82992",
    "source": "NHK"
   }
  ],
