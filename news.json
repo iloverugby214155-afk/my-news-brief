@@ -1,10 +1,10 @@
 {
- "date": "2026-11-29",
- "label": "2026年11月29日（日）",
+ "date": "2026-11-30",
+ "label": "2026年11月30日（月）",
  "headline": [
-  "日経平均は週間で2,274円（4.0%）高の5万8,711円。来週はフアンCEOの米議会公聴会、12/4の米雇用統計、12/8〜9のFOMCが焦点",
-  "監査意見不表明・レビュー結論不表明の上場会社は今年9社で、2021年以降で最多。11月下旬も監査法人交代の開示が続く",
-  "政府はAI推進法を改正し、AI開発企業への罰則を設ける方向。NHK世論調査では生成AIが「犯罪に悪用される」との不安が73%"
+  "日経平均は1,211円高の5万8,711円と大幅続伸、米株も感謝祭明けに3指数そろって上昇し週間ではS&P500が5.6%高",
+  "アンソロピック株が11%急騰し公開価格83ドルを回復、エヌビディアはCEO復帰のフアン氏が12月1日に米下院で非公開聴取へ",
+  "今週は植田日銀総裁の発言（30日）と米11月雇用統計（4日）が焦点、ドル円は159円台半ばで160円目前の足踏み"
  ],
  "markets": [
   {
@@ -29,179 +29,188 @@
    "value": "—"
   },
   {
-   "chg": "-0.03円",
-   "dir": 0,
+   "chg": "-0.09円",
+   "dir": -1,
    "name": "ドル円",
-   "note": "週末",
-   "value": "159.57"
+   "note": "11/30 6時",
+   "value": "159.5"
   }
  ],
  "picks": [
-  "20261129-nvidia-hearing",
-  "20261129-tepco",
-  "20261129-nikkei-week"
+  "20261130-anthropic",
+  "20261130-nvidia",
+  "20261130-usstocks"
  ],
  "items": [
   {
-   "id": "20261129-nikkei-week",
+   "id": "20261130-nikkei",
    "cat": "経済・市場",
    "imp": 3,
-   "title": "日経平均は週間4%高の5万8,711円、AI・半導体株の買い戻しで急反発",
+   "title": "日経平均1,211円高の大幅続伸、5万8,700円台を回復",
    "summary": "",
-   "url": "https://jp.investing.com/news/forex-news/article-1772498",
-   "source": "Investing.com（フィスコ）"
+   "url": "https://www.media-ir.com/news/?p=189674",
+   "source": "株式市場新聞"
   },
   {
-   "id": "20261129-blackfriday",
+   "id": "20261130-usstocks",
    "cat": "経済・市場",
-   "imp": 2,
-   "title": "米ブラックフライデーのネット売上は130億ドル超の見通し、予想を上回るペース",
+   "imp": 3,
+   "title": "米株、感謝祭明けの短縮取引で3指数上昇　S&P500は週間5.6%高",
    "summary": "",
-   "url": "https://jp.investing.com/news/stock-market-news/article-1772452",
-   "source": "Investing.com"
+   "url": "https://www.media-ir.com/news/?p=189692",
+   "source": "株式市場新聞"
   },
   {
-   "id": "20261129-next-week",
+   "id": "20261130-usdjpy",
    "cat": "為替・金利",
    "imp": 2,
-   "title": "ドル円は159円台後半で越週、来週は米雇用統計とFOMCを控える",
+   "title": "ドル円は159円台半ば、今週は植田総裁発言と米雇用統計が焦点",
    "summary": "",
-   "url": "https://jp.investing.com/news/forex-news/article-1772496",
-   "source": "Investing.com（フィスコ）"
+   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026113002000008/",
+   "source": "OANDA（共同通信）"
   },
   {
-   "id": "20261129-nvidia-hearing",
-   "cat": "企業",
-   "imp": 3,
-   "title": "エヌビディアのフアンCEO、来週は米下院・上院で相次ぎ公聴会へ",
-   "summary": "",
-   "url": "https://jp.investing.com/news/forex-news/article-1772496",
-   "source": "Investing.com（フィスコ）"
-  },
-  {
-   "id": "20261129-tepco",
-   "cat": "企業",
-   "imp": 2,
-   "title": "東電、資本提携の交渉相手に「株式を売る時は国の了承が必要」と条件提示",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82791",
-   "source": "NHK"
-  },
-  {
-   "id": "20261129-disclaimer",
-   "cat": "会計・監査",
-   "imp": 3,
-   "title": "意見不表明・結論不表明の上場会社は今年9社、2021年以降で最多",
-   "summary": "",
-   "url": "https://www.yasuda-cpa-office.com/post/post-20261116-01",
-   "source": "安田公認会計士事務所"
-  },
-  {
-   "id": "20261129-auditor-change",
-   "cat": "会計・監査",
-   "imp": 2,
-   "title": "11月下旬も監査法人の交代が続く、コシダカHDはひびきからトーマツへ",
-   "summary": "",
-   "url": "https://j-lic.com/change-in-auditors",
-   "source": "J-LIC"
-  },
-  {
-   "id": "20261129-ai-law",
+   "id": "20261130-anthropic",
    "cat": "AI・テック",
    "imp": 3,
-   "title": "AI推進法を改正し罰則を新設へ、安全対策が足りない開発企業が対象",
+   "title": "アンソロピック株が11%急騰、上場初日以来の大幅高で公開価格を回復",
    "summary": "",
-   "url": "https://www.sbbit.jp/article/cont1/188311",
-   "source": "ビジネス+IT"
+   "url": "https://forbesjapan.com/articles/detail/108981",
+   "source": "Forbes JAPAN"
   },
   {
-   "id": "20261129-ai-poll",
+   "id": "20261130-nvidia",
+   "cat": "AI・テック",
+   "imp": 3,
+   "title": "エヌビディア、CEO復帰のフアン氏が12月1日に米下院で非公開聴取へ",
+   "summary": "",
+   "url": "https://www.tokyo-np.co.jp/article/531317",
+   "source": "東京新聞（共同通信）"
+  },
+  {
+   "id": "20261130-ai-robot",
    "cat": "AI・テック",
    "imp": 1,
-   "title": "生成AIへの不安、「犯罪に悪用される」が73%　NHK世論調査",
+   "title": "政府、AIロボット国家戦略で2040年に約20兆円の市場獲得を目標",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261127de82786",
-   "source": "NHK"
+   "url": "https://www.media-ir.com/news/?p=189819",
+   "source": "株式市場新聞"
   },
   {
-   "id": "20261129-gpt62-billing",
-   "cat": "AI・テック",
+   "id": "20261130-kpmg-ai",
+   "cat": "会計・監査",
+   "imp": 2,
+   "title": "KPMGジャパン、企業のAIエージェントを一括管理するソリューションを提供開始",
+   "summary": "",
+   "url": "https://kaikeinews.hatenablog.com/entry/2026/11/29/143422",
+   "source": "会計ニュース・コレクター"
+  },
+  {
+   "id": "20261130-asbj",
+   "cat": "会計・監査",
+   "imp": 2,
+   "title": "ASBJ、排出量取引制度の会計処理で公開草案へ　組込デリバティブの区分処理も検討",
+   "summary": "",
+   "url": "https://www.asb-j.jp/jp/project/proceedings/y2026/2026-1117.html",
+   "source": "企業会計基準委員会"
+  },
+  {
+   "id": "20261130-suntax",
+   "cat": "会計・監査",
+   "imp": 2,
+   "title": "サン電子、300億円超の申告漏れを指摘され約120億円を費用計上",
+   "summary": "",
+   "url": "https://kaikeinews.hatenablog.com/entry/2026/11/28/162902",
+   "source": "会計ニュース・コレクター"
+  },
+  {
+   "id": "20261130-citi",
+   "cat": "会計・監査",
+   "imp": 2,
+   "title": "シティ、ロンドン子会社で350億ドルのリスク資産過少計上　幹部を刷新",
+   "summary": "",
+   "url": "https://kaikeinews.hatenablog.com/entry/2026/11/29/190723",
+   "source": "会計ニュース・コレクター"
+  },
+  {
+   "id": "20261130-jt",
+   "cat": "企業",
+   "imp": 2,
+   "title": "JT、米アルトリアと英インペリアル・ブランズの共同買収を検討と報道",
+   "summary": "",
+   "url": "https://jp.investing.com/news/stock-market-news/article-1771933",
+   "source": "Investing.com（Fisco）"
+  },
+  {
+   "id": "20261130-buyback",
+   "cat": "企業",
    "imp": 1,
-   "title": "OpenAI、GPT-6.2の課金設定の誤りを修正　実際に使える量は減る",
+   "title": "12月は非公開化に伴う上場廃止や株式分割が相次ぐ",
    "summary": "",
-   "url": "https://note.com/hirokimiyano/n/n87a978ec6946",
-   "source": "note"
+   "url": "https://www.media-ir.com/news/?p=189819",
+   "source": "株式市場新聞"
   },
   {
-   "id": "20261129-match-act",
+   "id": "20261130-tariff",
    "cat": "国際",
-   "imp": 2,
-   "title": "米国の半導体装置の輸出規制強化法案、オランダが「自国には適用しないで」",
+   "imp": 3,
+   "title": "米、日本など14カ国・地域に新関税案　日本は15%",
    "summary": "",
-   "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908w9jb.html",
-   "source": "新浪新聞"
+   "url": "https://gentosha-go.com/articles/-/83972",
+   "source": "幻冬舎ゴールドオンライン"
   },
   {
-   "id": "20261129-politics",
+   "id": "20261130-usbank",
+   "cat": "国際",
+   "imp": 1,
+   "title": "米インディアナ州の地銀が破綻、2年強ぶりの規模",
+   "summary": "",
+   "url": "https://kaikeinews.hatenablog.com/entry/2026/11/29/154708",
+   "source": "会計ニュース・コレクター"
+  },
+  {
+   "id": "20261130-ukraine",
+   "cat": "国際",
+   "imp": 1,
+   "title": "ウクライナ軍、クリミア橋の完全破壊を計画か　英紙報道",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83295",
+   "source": "NHK"
+  },
+  {
+   "id": "20261130-tpnw",
+   "cat": "国際",
+   "imp": 1,
+   "title": "核兵器禁止条約の初の再検討会議が30日開幕",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83399",
+   "source": "NHK"
+  },
+  {
+   "id": "20261130-taxcut",
    "cat": "政治",
    "imp": 2,
-   "title": "問責否決で与党は消費税減税法案の成立へ、野党は疑惑追及を続ける構え",
+   "title": "食料品の消費税減税法案、会期末まで2週間切り与野党協議が活発化",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82805",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83390",
    "source": "NHK"
   },
   {
-   "id": "20261129-tpp",
-   "cat": "国際",
-   "imp": 2,
-   "title": "TPPの支援事務所を日本に設置、UAEなど3カ国と加盟交渉を始める",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82819",
-   "source": "NHK"
-  },
-  {
-   "id": "20261129-taiwan",
-   "cat": "国際",
-   "imp": 2,
-   "title": "台湾の統一地方選挙、台北市長選は国民党の現職・蒋万安氏が勝利宣言",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de83073",
-   "source": "NHK"
-  },
-  {
-   "id": "20261129-crimea",
-   "cat": "国際",
-   "imp": 1,
-   "title": "ウクライナがクリミア橋の完全破壊を計画と英紙報道",
-   "summary": "",
-   "url": "https://www.kanaloco.jp/news/international/article-1324476.html",
-   "source": "神奈川新聞（共同通信）"
-  },
-  {
-   "id": "20261129-nhk-trophy",
-   "cat": "スポーツ",
-   "imp": 2,
-   "title": "フィギュアNHK杯、マリニンが300点超えで初優勝　千葉百音は2位",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82900",
-   "source": "NHK"
-  },
-  {
-   "id": "20261129-j1",
+   "id": "20261130-nadeshiko",
    "cat": "スポーツ",
    "imp": 1,
-   "title": "J1第17節、柏が広島との直接対決を逆転で制して2位に浮上",
+   "title": "なでしこジャパン、ブラジルと2-2で引き分け",
    "summary": "",
-   "url": "https://www.soccer-king.jp/news/japan/jl/20261128/2232332.html",
-   "source": "サッカーキング"
+   "url": "https://daily.co.jp/soccer/2026/11/29/0021086185.shtml",
+   "source": "デイリースポーツ"
   },
   {
-   "id": "20261129-boar",
+   "id": "20261130-nhkleak",
    "cat": "社会",
-   "imp": 1,
-   "title": "静岡市の住宅街でイノシシが店のガラスを割り、7人にけが",
+   "imp": 2,
+   "title": "NHK文化センターに不正アクセス、約121万人分の個人情報が漏えいか",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261128de82992",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83350",
    "source": "NHK"
   }
  ],
