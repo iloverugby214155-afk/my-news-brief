@@ -1,217 +1,190 @@
 {
- "date": "2026-11-30",
- "label": "2026年11月30日（月）",
+ "date": "2026-12-01",
+ "label": "2026年12月1日（火）",
  "headline": [
-  "日経平均は1,211円高の5万8,711円と大幅続伸、米株も感謝祭明けに3指数そろって上昇し週間ではS&P500が5.6%高",
-  "アンソロピック株が11%急騰し公開価格83ドルを回復、エヌビディアはCEO復帰のフアン氏が12月1日に米下院で非公開聴取へ",
-  "今週は植田日銀総裁の発言（30日）と米11月雇用統計（4日）が焦点、ドル円は159円台半ばで160円目前の足踏み"
+  "日経平均は1,359円高の6万70円、AI・半導体株の買い直しで約半月ぶりに6万円台を回復",
+  "米国株は3指数そろって上昇、アンソロピック株が一時100ドル台に戻しナスダックは1.45%高",
+  "植田日銀総裁「12月会合を含め適切に判断」と利上げ継続を示唆、ドル円は159円台半ばで推移"
  ],
  "markets": [
   {
-   "chg": "+1,211.95 (+2.11%)",
+   "chg": "+1,359.64 (+2.32%)",
    "dir": 1,
    "name": "日経平均",
-   "note": "11/27終値",
-   "value": "58,711.11"
+   "note": "11/30終値",
+   "value": "60,070.75"
   },
   {
-   "chg": "+114.71 (+1.60%)",
+   "chg": "+0.55%",
    "dir": 1,
    "name": "S&P500",
-   "note": "11/27終値",
-   "value": "7,297.49"
+   "note": "11/30終値",
+   "value": "7,337.48"
   },
   {
-   "chg": "取得できず",
-   "dir": 0,
+   "chg": "+467.40 (+2.91%)",
+   "dir": 1,
    "name": "FANG+",
-   "note": "",
-   "value": "—"
+   "note": "11/27終値",
+   "value": "16,525.35"
   },
   {
-   "chg": "-0.09円",
-   "dir": -1,
+   "chg": "ほぼ横ばい",
+   "dir": 0,
    "name": "ドル円",
-   "note": "11/30 6時",
+   "note": "12/1早朝",
    "value": "159.5"
   }
  ],
  "picks": [
-  "20261130-anthropic",
-  "20261130-nvidia",
-  "20261130-usstocks"
+  "20261201-nvidia",
+  "20261201-anthropic",
+  "20261201-kioxia"
  ],
  "items": [
   {
-   "id": "20261130-nikkei",
+   "id": "20261201-nikkei",
    "cat": "経済・市場",
    "imp": 3,
-   "title": "日経平均1,211円高の大幅続伸、5万8,700円台を回復",
+   "title": "日経平均は1,359円高の6万70円、3連騰で約半月ぶりに6万円台を回復",
    "summary": "",
-   "url": "https://www.media-ir.com/news/?p=189674",
-   "source": "株式市場新聞"
+   "url": "https://s.kabutan.jp/news/n202611301090/",
+   "source": "株探"
   },
   {
-   "id": "20261130-usstocks",
+   "id": "20261201-usstocks",
    "cat": "経済・市場",
    "imp": 3,
-   "title": "米株、感謝祭明けの短縮取引で3指数上昇　S&P500は週間5.6%高",
+   "title": "米国株は3指数そろって上昇、ナスダック1.45%高でAI関連に買いが続く",
    "summary": "",
-   "url": "https://www.media-ir.com/news/?p=189692",
-   "source": "株式市場新聞"
+   "url": "https://jp.bloomingbit.io/feed/news/125555",
+   "source": "bloomingbit"
   },
   {
-   "id": "20261130-usdjpy",
+   "id": "20261201-anthropic",
+   "cat": "AI・テック",
+   "imp": 3,
+   "title": "アンソロピック株が7%高、上場初日以来の100ドル台を一時回復",
+   "summary": "",
+   "url": "https://s.kabutan.jp/news/n202612010012/",
+   "source": "株探"
+  },
+  {
+   "id": "20261201-nvidia",
+   "cat": "企業",
+   "imp": 3,
+   "title": "エヌビディアのフアンCEO、きょう下院で非公開証言　3日には上院で初の公開証言",
+   "summary": "",
+   "url": "https://kashiwamichi.com/usstock-huang-hearing/",
+   "source": "かしわみち"
+  },
+  {
+   "id": "20261201-kioxia",
+   "cat": "企業",
+   "imp": 2,
+   "title": "キオクシアが売買代金トップで連騰、米サンディスク急騰が追い風",
+   "summary": "",
+   "url": "https://minkabu.jp/news/4674393",
+   "source": "みんかぶ"
+  },
+  {
+   "id": "20261201-spacex-tesla",
+   "cat": "企業",
+   "imp": 2,
+   "title": "スペースXとテスラが合併合意に近づく、史上最大の株式交換案件に",
+   "summary": "",
+   "url": "https://diamond.jp/articles/-/404535",
+   "source": "ダイヤモンド・オンライン（WSJ）"
+  },
+  {
+   "id": "20261201-ueda",
+   "cat": "為替・金利",
+   "imp": 3,
+   "title": "植田日銀総裁「次回会合を含め適切に判断」、利上げを続ける姿勢を示す",
+   "summary": "",
+   "url": "https://373news.com/news/national/detail/2026113001000485",
+   "source": "南日本新聞（共同）"
+  },
+  {
+   "id": "20261201-usdjpy",
    "cat": "為替・金利",
    "imp": 2,
-   "title": "ドル円は159円台半ば、今週は植田総裁発言と米雇用統計が焦点",
+   "title": "ドル円は159円台半ばで小動き、10月末〜11月の介入はゼロ",
    "summary": "",
-   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026113002000008/",
-   "source": "OANDA（共同通信）"
+   "url": "https://zai.diamond.jp/articles/-/499929",
+   "source": "ザイFX！"
   },
   {
-   "id": "20261130-anthropic",
-   "cat": "AI・テック",
+   "id": "20261201-jicpa-registration",
+   "cat": "会計・監査",
    "imp": 3,
-   "title": "アンソロピック株が11%急騰、上場初日以来の大幅高で公開価格を回復",
+   "title": "会計士協会、上場会社等監査人の「登録取消し」の判断基準を制定",
    "summary": "",
-   "url": "https://forbesjapan.com/articles/detail/108981",
-   "source": "Forbes JAPAN"
+   "url": "https://jicpa.or.jp/specialized_field/20261126cfj.html",
+   "source": "日本公認会計士協会"
   },
   {
-   "id": "20261130-nvidia",
+   "id": "20261201-nichiryoku",
+   "cat": "会計・監査",
+   "imp": 2,
+   "title": "ニチリョクが決算遅延の検証結果を公表、原因は経理業務の属人化",
+   "summary": "",
+   "url": "https://japanir.jp/company/company-7578/ir/7578-20261130-01_wp_general_ir/",
+   "source": "Japan IR"
+  },
+  {
+   "id": "20261201-aws-week",
    "cat": "AI・テック",
-   "imp": 3,
-   "title": "エヌビディア、CEO復帰のフアン氏が12月1日に米下院で非公開聴取へ",
-   "summary": "",
-   "url": "https://www.tokyo-np.co.jp/article/531317",
-   "source": "東京新聞（共同通信）"
-  },
-  {
-   "id": "20261130-ai-robot",
-   "cat": "AI・テック",
-   "imp": 1,
-   "title": "政府、AIロボット国家戦略で2040年に約20兆円の市場獲得を目標",
-   "summary": "",
-   "url": "https://www.media-ir.com/news/?p=189819",
-   "source": "株式市場新聞"
-  },
-  {
-   "id": "20261130-kpmg-ai",
-   "cat": "会計・監査",
    "imp": 2,
-   "title": "KPMGジャパン、企業のAIエージェントを一括管理するソリューションを提供開始",
+   "title": "AWS re:Invent開幕、今週はAI関連の発表と決算が集中",
    "summary": "",
-   "url": "https://kaikeinews.hatenablog.com/entry/2026/11/29/143422",
-   "source": "会計ニュース・コレクター"
+   "url": "https://www.tradingkey.com/jp/analysis/stocks/us-stocks/262326661-week-ahead-jensen-huang-congress-nvidia-gtc-aws-us-nonfarm-tradingkey",
+   "source": "TradingKey"
   },
   {
-   "id": "20261130-asbj",
-   "cat": "会計・監査",
-   "imp": 2,
-   "title": "ASBJ、排出量取引制度の会計処理で公開草案へ　組込デリバティブの区分処理も検討",
-   "summary": "",
-   "url": "https://www.asb-j.jp/jp/project/proceedings/y2026/2026-1117.html",
-   "source": "企業会計基準委員会"
-  },
-  {
-   "id": "20261130-suntax",
-   "cat": "会計・監査",
-   "imp": 2,
-   "title": "サン電子、300億円超の申告漏れを指摘され約120億円を費用計上",
-   "summary": "",
-   "url": "https://kaikeinews.hatenablog.com/entry/2026/11/28/162902",
-   "source": "会計ニュース・コレクター"
-  },
-  {
-   "id": "20261130-citi",
-   "cat": "会計・監査",
-   "imp": 2,
-   "title": "シティ、ロンドン子会社で350億ドルのリスク資産過少計上　幹部を刷新",
-   "summary": "",
-   "url": "https://kaikeinews.hatenablog.com/entry/2026/11/29/190723",
-   "source": "会計ニュース・コレクター"
-  },
-  {
-   "id": "20261130-jt",
-   "cat": "企業",
-   "imp": 2,
-   "title": "JT、米アルトリアと英インペリアル・ブランズの共同買収を検討と報道",
-   "summary": "",
-   "url": "https://jp.investing.com/news/stock-market-news/article-1771933",
-   "source": "Investing.com（Fisco）"
-  },
-  {
-   "id": "20261130-buyback",
-   "cat": "企業",
-   "imp": 1,
-   "title": "12月は非公開化に伴う上場廃止や株式分割が相次ぐ",
-   "summary": "",
-   "url": "https://www.media-ir.com/news/?p=189819",
-   "source": "株式市場新聞"
-  },
-  {
-   "id": "20261130-tariff",
+   "id": "20261201-opec",
    "cat": "国際",
-   "imp": 3,
-   "title": "米、日本など14カ国・地域に新関税案　日本は15%",
+   "imp": 2,
+   "title": "OPECプラス、2027年の生産量の決定を来年6月に先送り　イラクは評価に反発",
    "summary": "",
-   "url": "https://gentosha-go.com/articles/-/83972",
-   "source": "幻冬舎ゴールドオンライン"
+   "url": "https://www.oanda.jp/lab-education/market_news/20261130_opec_plus_result/",
+   "source": "OANDA証券"
   },
   {
-   "id": "20261130-usbank",
-   "cat": "国際",
+   "id": "20261201-usjobs",
+   "cat": "為替・金利",
    "imp": 1,
-   "title": "米インディアナ州の地銀が破綻、2年強ぶりの規模",
+   "title": "今週は米雇用統計に注目、来週のFOMCでの利上げ判断を左右",
    "summary": "",
-   "url": "https://kaikeinews.hatenablog.com/entry/2026/11/29/154708",
-   "source": "会計ニュース・コレクター"
+   "url": "https://s.kabutan.jp/news/n202612010012/",
+   "source": "株探"
   },
   {
-   "id": "20261130-ukraine",
-   "cat": "国際",
-   "imp": 1,
-   "title": "ウクライナ軍、クリミア橋の完全破壊を計画か　英紙報道",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83295",
-   "source": "NHK"
-  },
-  {
-   "id": "20261130-tpnw",
-   "cat": "国際",
-   "imp": 1,
-   "title": "核兵器禁止条約の初の再検討会議が30日開幕",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83399",
-   "source": "NHK"
-  },
-  {
-   "id": "20261130-taxcut",
+   "id": "20261201-diet",
    "cat": "政治",
    "imp": 2,
-   "title": "食料品の消費税減税法案、会期末まで2週間切り与野党協議が活発化",
+   "title": "高市首相、会期末まで2週間を切り「残る法案の成立を」と指示",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83390",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261130de83616",
    "source": "NHK"
   },
   {
-   "id": "20261130-nadeshiko",
+   "id": "20261201-premier",
    "cat": "スポーツ",
    "imp": 1,
-   "title": "なでしこジャパン、ブラジルと2-2で引き分け",
+   "title": "プレミア第12節、首位アーセナルはシティと2-2　田中碧のリーズは快勝",
    "summary": "",
-   "url": "https://daily.co.jp/soccer/2026/11/29/0021086185.shtml",
-   "source": "デイリースポーツ"
+   "url": "https://www.sportzorg24.tv/premier-league-2026-27-matchday-12",
+   "source": "sportzorg24"
   },
   {
-   "id": "20261130-nhkleak",
+   "id": "20261201-bakurocho",
    "cat": "社会",
    "imp": 2,
-   "title": "NHK文化センターに不正アクセス、約121万人分の個人情報が漏えいか",
+   "title": "JR馬喰町駅で女性がホームから突き落とされ死亡、20歳の男を逮捕",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261129de83350",
-   "source": "NHK"
+   "url": "https://news.yahoo.co.jp/articles/a1a9df13137500ff41681f311071c40bd303d011",
+   "source": "FNN（Yahoo!ニュース）"
   }
  ],
  "page": "https://claude.ai/artifact/JexwF1HzfYaMYAbrjYzt3W"
