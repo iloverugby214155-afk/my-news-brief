@@ -1,216 +1,225 @@
 {
- "date": "2026-12-02",
- "label": "2026年12月2日（水）",
+ "date": "2026-12-03",
+ "label": "2026年12月3日（木）",
  "headline": [
-  "日経平均は285円高の6万355円で4日続伸、ソフトバンクGが4.7%高とAI株が相場を支える",
-  "米求人件数と製造業指標が予想を上回り米10年債利回りが5%を突破、ドル円は7月末以来の160円台後半へ",
-  "会計士協会が監査事務所の「人的体制」の新要件案を公表、ニデックの監査人調査の経緯も説明"
+  "日経平均は276円高の6万632円で5日続伸、東京エレクトロンやファーストリテイリングが押し上げ",
+  "「投資の神様」バフェット氏が96歳で死去、米国株はダウ高・ナスダック安のまちまち",
+  "監査法人やまぶきが会計士の退職を理由に上場5社の監査を辞任、後任はオリエント監査法人"
  ],
  "markets": [
   {
-   "chg": "+285.10 (+0.47%)",
+   "chg": "+276.88 (+0.46%)",
    "dir": 1,
    "name": "日経平均",
-   "note": "12/1終値",
-   "value": "60,355.85"
+   "note": "12/2終値",
+   "value": "60,632.73"
   },
   {
-   "chg": "取得できず",
-   "dir": 0,
+   "chg": "+0.81%",
+   "dir": 1,
    "name": "S&P500",
-   "note": "12/1終値は確認できず（引け直前でダウ+0.24%、ナスダック+1.36%）",
-   "value": "—"
+   "note": "12/1終値（12/2は引け22分前で+0.15%、終値は未確認）",
+   "value": "7,404.20"
   },
   {
    "chg": "取得できず",
    "dir": 0,
    "name": "FANG+",
-   "note": "12/1終値は確認できず",
+   "note": "直近の終値を確認できず",
    "value": "—"
   },
   {
-   "chg": "約+1.3円 (+0.8%)（円安）",
-   "dir": 1,
+   "chg": "前日朝比ほぼ横ばい（±0円前後, ±0.0%）",
+   "dir": 0,
    "name": "ドル円",
-   "note": "12/1 NY市場（高値160.90円）",
+   "note": "12/3早朝・NY市場（160.96→160.78円）",
    "value": "160円80銭前後"
   }
  ],
  "picks": [
-  "20261202-jicpa-staff",
-  "20261202-jicpa-nidec",
-  "20261202-nikkei"
+  "20261203-yamabuki",
+  "20261203-nikkei",
+  "20261203-kelly"
  ],
  "items": [
   {
-   "id": "20261202-nikkei",
+   "id": "20261203-nikkei",
    "cat": "経済・市場",
    "imp": 3,
-   "title": "日経平均は285円高の6万355円、4日続伸で6万円台を維持",
+   "title": "日経平均は276円高の6万632円、5日続伸で11月中旬以来の高値",
    "summary": "",
-   "url": "https://moneyworld.jp/news/detail?id=224039",
-   "source": "QUICK Money World"
+   "url": "https://www.oanda.jp/lab-education/market_news/mn_1046874_202612021753/",
+   "source": "OANDA（共同通信）"
   },
   {
-   "id": "20261202-usstocks",
+   "id": "20261203-usstocks",
    "cat": "経済・市場",
    "imp": 2,
-   "title": "米国株はナスダックが1.36%高、ダウも小幅高で師走相場が始まる",
+   "title": "米国株はダウ高・ナスダック安、ハイテクからディフェンシブへ資金が移る",
    "summary": "",
-   "url": "https://s.kabutan.jp/news/n202612020056/",
-   "source": "株探"
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq",
+   "source": "Kitco（Reuters）"
   },
   {
-   "id": "20261202-hojin",
+   "id": "20261203-buffett",
+   "cat": "経済・市場",
+   "imp": 3,
+   "title": "「投資の神様」ウォーレン・バフェット氏が96歳で死去",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84773",
+   "source": "NHK"
+  },
+  {
+   "id": "20261203-cooljapan",
    "cat": "経済・市場",
    "imp": 2,
-   "title": "法人企業統計、7〜9月の経常利益は12.0%増　設備投資は5.4%増で7期連続プラス",
+   "title": "クールジャパン機構、有識者会議が「期限を待たず廃止を」の方向",
    "summary": "",
-   "url": "https://www.oanda.jp/lab-education/market_news/hojin-q3-2026-review/",
-   "source": "OANDA"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84744",
+   "source": "NHK"
   },
   {
-   "id": "20261202-usdjpy",
+   "id": "20261203-yen",
    "cat": "為替・金利",
    "imp": 3,
-   "title": "ドル円は160円台後半、米10年債利回りが5%を突破",
+   "title": "ドル円は160円台後半、日米財務相がきょう夜にオンライン会談へ",
    "summary": "",
-   "url": "https://www.zaikei.co.jp/article/20261202/880019.html",
-   "source": "財経新聞（Fisco）"
+   "url": "https://www.tokyo-np.co.jp/article/532288",
+   "source": "東京新聞（共同通信）"
   },
   {
-   "id": "20261202-jgb",
+   "id": "20261203-fedhike",
    "cat": "為替・金利",
-   "imp": 1,
-   "title": "国内長期金利は2.645%に上昇、日銀の利上げ観測が続く",
+   "imp": 2,
+   "title": "来週のFRB利上げ観測が9割に、ADP民間雇用は7.6万人増",
    "summary": "",
-   "url": "https://www.zaikei.co.jp/article/20261201/879954.html",
-   "source": "財経新聞（Fisco）"
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html",
+   "source": "Yahoo Finance"
   },
   {
-   "id": "20261202-lattice",
+   "id": "20261203-awsai",
    "cat": "AI・テック",
    "imp": 2,
-   "title": "アンソロピック、耐量子暗号の理論的な弱点を指摘する論文を公表",
+   "title": "AWS re:Inventで発表相次ぐ、アマゾンが大型オープンモデル「Ergo」公開",
    "summary": "",
-   "url": "https://jinacoin.ne.jp/anthropic-lattice-20261201/",
-   "source": "JinaCoin"
+   "url": "https://aienews.org/digest/2026-12-02/",
+   "source": "AI News Digest"
   },
   {
-   "id": "20261202-nvidia",
-   "cat": "企業",
-   "imp": 2,
-   "title": "エヌビディアのフアンCEO、下院の非公開聴取で中国への流出疑惑を否定",
-   "summary": "",
-   "url": "https://www.zaikei.co.jp/article/20261201/880016.html",
-   "source": "財経新聞"
-  },
-  {
-   "id": "20261202-sbg",
-   "cat": "企業",
-   "imp": 2,
-   "title": "ソフトバンクGが4.7%高で4日続伸、アンソロピック株高でOpenAIへの懸念が和らぐ",
-   "summary": "",
-   "url": "https://news.jkn.co.kr/editions/japanese/post/1137682",
-   "source": "財経日報"
-  },
-  {
-   "id": "20261202-ses",
-   "cat": "企業",
+   "id": "20261203-metidc",
+   "cat": "AI・テック",
    "imp": 1,
-   "title": "SES企業「エンジニアのミカタ」が破産へ、経歴詐称の指摘から約2カ月",
+   "title": "経産省、データセンターの建設適地を事業者に紹介へ",
    "summary": "",
-   "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
-   "source": "ITmedia NEWS"
-  },
-  {
-   "id": "20261202-jicpa-staff",
-   "cat": "会計・監査",
-   "imp": 3,
-   "title": "会計士協会、上場会社を監査する事務所の「人的体制」の新要件案を公表",
-   "summary": "",
-   "url": "https://jicpa.or.jp/news/information/files/3-99-0-0-20261130-3.pdf",
-   "source": "日本公認会計士協会"
-  },
-  {
-   "id": "20261202-jicpa-nidec",
-   "cat": "会計・監査",
-   "imp": 3,
-   "title": "会計士協会、ニデックの監査人調査に着手した経緯を会見で説明",
-   "summary": "",
-   "url": "https://jicpa.or.jp/news/information/2026/20261130cfa.html",
-   "source": "日本公認会計士協会"
-  },
-  {
-   "id": "20261202-jicpa-hack",
-   "cat": "会計・監査",
-   "imp": 2,
-   "title": "会計士協会のサイトに不正アクセス、CPDオンラインの停止が続く",
-   "summary": "",
-   "url": "https://jicpa.or.jp/news/information/2026/20261022ifb.html",
-   "source": "日本公認会計士協会"
-  },
-  {
-   "id": "20261202-kaiho",
-   "cat": "会計・監査",
-   "imp": 1,
-   "title": "監視委、海帆株の大量保有報告書の虚偽記載などで課徴金を勧告",
-   "summary": "",
-   "url": "https://www.fsa.go.jp/sesc/news/c_2026/2026/20261201-1.html",
-   "source": "証券取引等監視委員会"
-  },
-  {
-   "id": "20261202-asbj-epi",
-   "cat": "会計・監査",
-   "imp": 1,
-   "title": "ASBJ、電子決済手段の実務対応報告の改正でコメントを反映　外国の信託型も預金に近い扱いに",
-   "summary": "",
-   "url": "https://digital.chuokeizai.co.jp/n/n4020a90da07b?gs=40922bfa6d1be7d2935c8131c6352b01",
-   "source": "中央経済社Digital（経理情報）"
-  },
-  {
-   "id": "20261202-teisu",
-   "cat": "政治",
-   "imp": 2,
-   "title": "衆院の比例定数を31削減する法案が衆院通過、参院での成立は不透明",
-   "summary": "",
-   "url": "https://novaist.jp/articles/japan-house-seat-cut-bill/",
-   "source": "NOVAIST"
-  },
-  {
-   "id": "20261202-thirdchild",
-   "cat": "政治",
-   "imp": 1,
-   "title": "自民党、第3子以降に1000万円規模の給付検討を高市首相に提言",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84607",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84722",
    "source": "NHK"
   },
   {
-   "id": "20261202-ukraine",
+   "id": "20261203-nvidia",
+   "cat": "企業",
+   "imp": 2,
+   "title": "エヌビディア株が下落、フアン氏は下院の非公開聴取で疑惑を否定",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84746",
+   "source": "NHK"
+  },
+  {
+   "id": "20261203-anthropic",
+   "cat": "企業",
+   "imp": 2,
+   "title": "アンソロピック株、12月1日に上場来の最高終値　初値に迫る",
+   "summary": "",
+   "url": "https://www.kensinhan.com/entry/2026/12/02/065030",
+   "source": "端くれ投資家の奮闘記"
+  },
+  {
+   "id": "20261203-yamabuki",
+   "cat": "会計・監査",
+   "imp": 3,
+   "title": "監査法人やまぶき、会計士の退職で上場5社の監査を辞任　後任はオリエント",
+   "summary": "",
+   "url": "https://kaikeinews.hatenablog.com/entry/2026/12/02/183619",
+   "source": "会計ニュース・コレクター"
+  },
+  {
+   "id": "20261203-kelly",
+   "cat": "会計・監査",
+   "imp": 2,
+   "title": "日産ケリー元代表取締役、有報虚偽記載事件で一部有罪が確定へ",
+   "summary": "",
+   "url": "https://www.jiji.com/jc/article?k=2026120100809&g=soc",
+   "source": "時事ドットコム"
+  },
+  {
+   "id": "20261203-asbjweb",
+   "cat": "会計・監査",
+   "imp": 1,
+   "title": "財務会計基準機構、開示実務の新任者向けWebセミナーを無料公開",
+   "summary": "",
+   "url": "https://kaikeinews.hatenablog.com/entry/2026/12/01/195345",
+   "source": "会計ニュース・コレクター"
+  },
+  {
+   "id": "20261203-kyiv",
    "cat": "国際",
    "imp": 2,
-   "title": "ゼレンスキー大統領、現在の前線での停戦に用意　占領地の承認は拒否",
+   "title": "ロシアがキーウなどに大規模攻撃、5人死亡　橋やエネルギー施設も被害",
    "summary": "",
-   "url": "https://globaleye24.com/ja/news/zelensky-says-ukraine-ready-for-ceasefire-along-current-line-3831",
-   "source": "GlobalEye24"
+   "url": "https://www.newsweekjapan.jp/articles/-/341908",
+   "source": "ニューズウィーク日本版（ロイター）"
   },
   {
-   "id": "20261202-basket",
-   "cat": "スポーツ",
-   "imp": 1,
-   "title": "バスケ男子日本代表、3大会連続のW杯出場が決定",
+   "id": "20261203-hormuz",
+   "cat": "国際",
+   "imp": 2,
+   "title": "ホルムズ海峡でタンカー被害相次ぐ、原油は北海ブレントで96ドル台",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84371",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/",
+   "source": "BNN Bloomberg（AP）"
+  },
+  {
+   "id": "20261203-diet",
+   "cat": "政治",
+   "imp": 2,
+   "title": "国会会期末まで10日、与党は減税・定数削減の2法案の成立を急ぐ",
+   "summary": "",
+   "url": "https://ryukyushimpo.jp/kyodo/entry-5624571.html",
+   "source": "琉球新報（共同通信）"
+  },
+  {
+   "id": "20261203-defense",
+   "cat": "政治",
+   "imp": 1,
+   "title": "防衛費、関連経費と合わせ2031年度にGDP比3%程度で調整",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84738",
    "source": "NHK"
   },
   {
-   "id": "20261202-ryukogo",
+   "id": "20261203-tabletennis",
+   "cat": "スポーツ",
+   "imp": 1,
+   "title": "卓球混合団体W杯、日本が開幕7連勝で準決勝へ",
+   "summary": "",
+   "url": "https://daily.co.jp/general/2026/12/02/0021097553.shtml",
+   "source": "デイリースポーツ"
+  },
+  {
+   "id": "20261203-gamba",
+   "cat": "スポーツ",
+   "imp": 1,
+   "title": "G大阪、ACLEで全北に0-1　6試合目で初黒星",
+   "summary": "",
+   "url": "https://www.footballchannel.jp/2026/12/02/post1060448/",
+   "source": "フットボールチャンネル"
+  },
+  {
+   "id": "20261203-sakai",
    "cat": "社会",
    "imp": 1,
-   "title": "2026年の新語・流行語大賞は「りくりゅう」",
+   "title": "堺市で木造2階建て集合住宅が全焼、2人死亡・3人けが",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84148",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84768",
    "source": "NHK"
   }
  ],
