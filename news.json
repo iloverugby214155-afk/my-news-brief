@@ -1,25 +1,25 @@
 {
- "date": "2026-12-03",
- "label": "2026年12月3日（木）",
+ "date": "2026-12-04",
+ "label": "2026年12月4日（金）",
  "headline": [
-  "日経平均は276円高の6万632円で5日続伸、東京エレクトロンやファーストリテイリングが押し上げ",
-  "「投資の神様」バフェット氏が96歳で死去、米国株はダウ高・ナスダック安のまちまち",
-  "監査法人やまぶきが会計士の退職を理由に上場5社の監査を辞任、後任はオリエント監査法人"
+  "日経平均は977円高の6万1,609円で6日続伸、グーグルのデータセンター投資でAI・半導体株に買い",
+  "NSAとAI・テック8社が耐量子暗号への移行を呼びかけ、ビットコインは一時14%超の急落",
+  "エヌビディアの10-Q提出期限がきょう到来、SECの会計調査報道で開示内容に注目"
  ],
  "markets": [
   {
-   "chg": "+276.88 (+0.46%)",
+   "chg": "+977.17 (+1.61%)",
    "dir": 1,
    "name": "日経平均",
-   "note": "12/2終値",
-   "value": "60,632.73"
+   "note": "12/3終値",
+   "value": "61,609.90"
   },
   {
-   "chg": "+0.81%",
-   "dir": 1,
+   "chg": "-2.94 (-0.04%)",
+   "dir": -1,
    "name": "S&P500",
-   "note": "12/1終値（12/2は引け22分前で+0.15%、終値は未確認）",
-   "value": "7,404.20"
+   "note": "12/2終値（12/3の終値は未確認。引け前はダウ130ドル前後安）",
+   "value": "7,401.26"
   },
   {
    "chg": "取得できず",
@@ -29,197 +29,197 @@
    "value": "—"
   },
   {
-   "chg": "前日朝比ほぼ横ばい（±0円前後, ±0.0%）",
-   "dir": 0,
+   "chg": "前日朝比 約-0.1円 (-0.1%)（小幅円高）",
+   "dir": -1,
    "name": "ドル円",
-   "note": "12/3早朝・NY市場（160.96→160.78円）",
-   "value": "160円80銭前後"
+   "note": "12/3 NY市場（160.26〜160.96円、日中は一時161円台半ば）",
+   "value": "160円70銭前後"
   }
  ],
  "picks": [
-  "20261203-yamabuki",
-  "20261203-nikkei",
-  "20261203-kelly"
+  "20261204-nvda10q",
+  "20261204-nikkei",
+  "20261204-jorudan"
  ],
  "items": [
   {
-   "id": "20261203-nikkei",
+   "id": "20261204-nikkei",
    "cat": "経済・市場",
    "imp": 3,
-   "title": "日経平均は276円高の6万632円、5日続伸で11月中旬以来の高値",
+   "title": "日経平均は977円高の6万1,609円、6日続伸で一時1,100円超の上げ",
    "summary": "",
-   "url": "https://www.oanda.jp/lab-education/market_news/mn_1046874_202612021753/",
-   "source": "OANDA（共同通信）"
+   "url": "https://finance.yahoo.co.jp/news/detail/771023ce46039ac91fafa3b7b3bb5d5ee57d584d",
+   "source": "株探ニュース（Yahoo!ファイナンス）"
   },
   {
-   "id": "20261203-usstocks",
+   "id": "20261204-usstocks",
    "cat": "経済・市場",
    "imp": 2,
-   "title": "米国株はダウ高・ナスダック安、ハイテクからディフェンシブへ資金が移る",
+   "title": "米国株はダウが8日ぶり反落、暗号技術への不安で暗号資産関連株が急落",
    "summary": "",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq",
-   "source": "Kitco（Reuters）"
+   "url": "https://finance.biggo.jp/news/00e7ddb7-9e76-4dbf-a87b-5f07a7e2592d",
+   "source": "BigGo ファイナンス"
   },
   {
-   "id": "20261203-buffett",
-   "cat": "経済・市場",
-   "imp": 3,
-   "title": "「投資の神様」ウォーレン・バフェット氏が96歳で死去",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84773",
-   "source": "NHK"
-  },
-  {
-   "id": "20261203-cooljapan",
+   "id": "20261204-bitcoin",
    "cat": "経済・市場",
    "imp": 2,
-   "title": "クールジャパン機構、有識者会議が「期限を待たず廃止を」の方向",
+   "title": "ビットコインが一時14%超の急落、5万1,000ドル台で2年ぶりの安値",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84744",
-   "source": "NHK"
+   "url": "https://finance.biggo.jp/news/86b18257-adc8-4c50-9533-06f50d11fce4",
+   "source": "BigGo ファイナンス"
   },
   {
-   "id": "20261203-yen",
+   "id": "20261204-katayama",
    "cat": "為替・金利",
    "imp": 3,
-   "title": "ドル円は160円台後半、日米財務相がきょう夜にオンライン会談へ",
+   "title": "片山財務相とベッセント長官がオンライン会談、ドル円は一時161円台半ばで約4カ月ぶりの円安",
    "summary": "",
-   "url": "https://www.tokyo-np.co.jp/article/532288",
-   "source": "東京新聞（共同通信）"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
+   "source": "NHK"
   },
   {
-   "id": "20261203-fedhike",
+   "id": "20261204-usrates",
    "cat": "為替・金利",
    "imp": 2,
-   "title": "来週のFRB利上げ観測が9割に、ADP民間雇用は7.6万人増",
+   "title": "米ISM非製造業指数が予想を上回り、米10年債利回りは5.07%台　来週のFRB利上げ観測が続く",
    "summary": "",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-as-investors-mourn-warren-buffett-ai-rally-stalls-171856624.html",
-   "source": "Yahoo Finance"
+   "url": "https://www.zaikei.co.jp/article/20261204/880477.html",
+   "source": "財経新聞（NY為替概況）"
   },
   {
-   "id": "20261203-awsai",
+   "id": "20261204-pqc",
+   "cat": "AI・テック",
+   "imp": 3,
+   "title": "NSAと米AI・テック8社、耐量子暗号への早期移行を呼びかけ　AIによる暗号解読への警戒が高まる",
+   "summary": "",
+   "url": "https://www.coindesk.com/ja/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+   "source": "CoinDesk Japan"
+  },
+  {
+   "id": "20261204-chinachips",
    "cat": "AI・テック",
    "imp": 2,
-   "title": "AWS re:Inventで発表相次ぐ、アマゾンが大型オープンモデル「Ergo」公開",
+   "title": "テンセントなど中国テック大手、来年のエヌビディア向け予算の一部を国産半導体へ",
    "summary": "",
-   "url": "https://aienews.org/digest/2026-12-02/",
-   "source": "AI News Digest"
+   "url": "https://www.zaikei.co.jp/article/20261203/880348.html",
+   "source": "財経新聞"
   },
   {
-   "id": "20261203-metidc",
-   "cat": "AI・テック",
-   "imp": 1,
-   "title": "経産省、データセンターの建設適地を事業者に紹介へ",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84722",
-   "source": "NHK"
-  },
-  {
-   "id": "20261203-nvidia",
+   "id": "20261204-nvidia",
    "cat": "企業",
    "imp": 2,
-   "title": "エヌビディア株が下落、フアン氏は下院の非公開聴取で疑惑を否定",
+   "title": "エヌビディアのフアンCEO、上院銀行委員会で輸出規制めぐり証言　株価の下落が続く",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84746",
-   "source": "NHK"
+   "url": "https://finance.biggo.jp/news/00e7ddb7-9e76-4dbf-a87b-5f07a7e2592d",
+   "source": "BigGo ファイナンス"
   },
   {
-   "id": "20261203-anthropic",
+   "id": "20261204-softbank",
    "cat": "企業",
    "imp": 2,
-   "title": "アンソロピック株、12月1日に上場来の最高終値　初値に迫る",
+   "title": "ソフトバンクGが約9%高、アンソロピック株の急伸でAI株への警戒が和らぐ",
    "summary": "",
-   "url": "https://www.kensinhan.com/entry/2026/12/02/065030",
-   "source": "端くれ投資家の奮闘記"
+   "url": "https://www.bloomberg.com/jp/news/articles/2026-12-03/TPFUVDT96OSN00?srnd=jp-stocks",
+   "source": "Bloomberg"
   },
   {
-   "id": "20261203-yamabuki",
+   "id": "20261204-nvda10q",
    "cat": "会計・監査",
    "imp": 3,
-   "title": "監査法人やまぶき、会計士の退職で上場5社の監査を辞任　後任はオリエント",
+   "title": "エヌビディアの10-Q、提出期限はきょう　SECが会計処理を調べていると報道",
    "summary": "",
-   "url": "https://kaikeinews.hatenablog.com/entry/2026/12/02/183619",
+   "url": "https://www.kucoin.com/ja/news/insight/NVDA/6b104b0e2a075d00075af98a",
+   "source": "KuCoin ニュース"
+  },
+  {
+   "id": "20261204-jorudan",
+   "cat": "会計・監査",
+   "imp": 2,
+   "title": "ジョルダン、監査報酬の上昇を理由に監査人をHLB ESネクストからOAG監査法人へ交代",
+   "summary": "",
+   "url": "https://kaikeinews.hatenablog.com/entry/2026/12/02/232032",
    "source": "会計ニュース・コレクター"
   },
   {
-   "id": "20261203-kelly",
-   "cat": "会計・監査",
-   "imp": 2,
-   "title": "日産ケリー元代表取締役、有報虚偽記載事件で一部有罪が確定へ",
-   "summary": "",
-   "url": "https://www.jiji.com/jc/article?k=2026120100809&g=soc",
-   "source": "時事ドットコム"
-  },
-  {
-   "id": "20261203-asbjweb",
+   "id": "20261204-fsawg",
    "cat": "会計・監査",
    "imp": 1,
-   "title": "財務会計基準機構、開示実務の新任者向けWebセミナーを無料公開",
+   "title": "金融審の成長企業への資金供給WG、きょう報告案を討議",
    "summary": "",
-   "url": "https://kaikeinews.hatenablog.com/entry/2026/12/01/195345",
-   "source": "会計ニュース・コレクター"
+   "url": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261204.html",
+   "source": "金融庁"
   },
   {
-   "id": "20261203-kyiv",
-   "cat": "国際",
-   "imp": 2,
-   "title": "ロシアがキーウなどに大規模攻撃、5人死亡　橋やエネルギー施設も被害",
-   "summary": "",
-   "url": "https://www.newsweekjapan.jp/articles/-/341908",
-   "source": "ニューズウィーク日本版（ロイター）"
-  },
-  {
-   "id": "20261203-hormuz",
-   "cat": "国際",
-   "imp": 2,
-   "title": "ホルムズ海峡でタンカー被害相次ぐ、原油は北海ブレントで96ドル台",
-   "summary": "",
-   "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/",
-   "source": "BNN Bloomberg（AP）"
-  },
-  {
-   "id": "20261203-diet",
+   "id": "20261204-diet",
    "cat": "政治",
    "imp": 2,
-   "title": "国会会期末まで10日、与党は減税・定数削減の2法案の成立を急ぐ",
+   "title": "国会会期末へ、野党は消費税減税と定数削減の並行審議を認めず　会期延長の見方も",
    "summary": "",
-   "url": "https://ryukyushimpo.jp/kyodo/entry-5624571.html",
-   "source": "琉球新報（共同通信）"
-  },
-  {
-   "id": "20261203-defense",
-   "cat": "政治",
-   "imp": 1,
-   "title": "防衛費、関連経費と合わせ2031年度にGDP比3%程度で調整",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84738",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86032",
    "source": "NHK"
   },
   {
-   "id": "20261203-tabletennis",
-   "cat": "スポーツ",
-   "imp": 1,
-   "title": "卓球混合団体W杯、日本が開幕7連勝で準決勝へ",
+   "id": "20261204-kyiv",
+   "cat": "国際",
+   "imp": 2,
+   "title": "ロシア軍の攻撃が続き、キーウの国立歌劇場付近にも無人機の破片",
    "summary": "",
-   "url": "https://daily.co.jp/general/2026/12/02/0021097553.shtml",
-   "source": "デイリースポーツ"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85386",
+   "source": "NHK"
   },
   {
-   "id": "20261203-gamba",
-   "cat": "スポーツ",
+   "id": "20261204-chinapatrol",
+   "cat": "国際",
    "imp": 1,
-   "title": "G大阪、ACLEで全北に0-1　6試合目で初黒星",
+   "title": "中国軍が東シナ海上空でパトロール、「日本の挑発への対応」と主張",
    "summary": "",
-   "url": "https://www.footballchannel.jp/2026/12/02/post1060448/",
-   "source": "フットボールチャンネル"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85979",
+   "source": "NHK"
   },
   {
-   "id": "20261203-sakai",
+   "id": "20261204-tsukahara",
+   "cat": "スポーツ",
+   "imp": 2,
+   "title": "「月面宙返り」の塚原光男さんが死去、78歳　五輪で金メダル5個",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85840",
+   "source": "NHK"
+  },
+  {
+   "id": "20261204-mlb",
+   "cat": "スポーツ",
+   "imp": 1,
+   "title": "大リーグが労使協定の合意に至らずロックアウトへ、選手会「ファンは野球を求めている」",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85383",
+   "source": "NHK"
+  },
+  {
+   "id": "20261204-minamata",
+   "cat": "社会",
+   "imp": 2,
+   "title": "水俣病の認定を求めた訴訟、最高裁が上告退け原告側の敗訴が確定",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85932",
+   "source": "NHK"
+  },
+  {
+   "id": "20261204-license",
    "cat": "社会",
    "imp": 1,
-   "title": "堺市で木造2階建て集合住宅が全焼、2人死亡・3人けが",
+   "title": "更新時に回収した免許証の個人情報を捜査に流用、新たに10府県警でも判明",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84768",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85432",
+   "source": "NHK"
+  },
+  {
+   "id": "20261204-gasoline",
+   "cat": "社会",
+   "imp": 1,
+   "title": "ガソリン価格への補助、3日から段階的に縮小　12月中に5円分",
+   "summary": "",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85335",
    "source": "NHK"
   }
  ],
