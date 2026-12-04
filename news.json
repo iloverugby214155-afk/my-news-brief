@@ -1,225 +1,189 @@
 {
- "date": "2026-12-04",
- "label": "2026年12月4日（金）",
+ "date": "2026-12-05",
+ "label": "2026年12月5日（土）",
  "headline": [
-  "日経平均は977円高の6万1,609円で6日続伸、グーグルのデータセンター投資でAI・半導体株に買い",
-  "NSAとAI・テック8社が耐量子暗号への移行を呼びかけ、ビットコインは一時14%超の急落",
-  "エヌビディアの10-Q提出期限がきょう到来、SECの会計調査報道で開示内容に注目"
+  "オープンAIの売上が社内目標を約2割下回ると報道、日経平均は1,665円安で6万円割れ、米ナスダックも2.37%安",
+  "金融庁が監査法人やまぶきに新規契約受注の6カ月停止と業務改善命令、暗号資産がらみの監査手続きの不備を認定",
+  "11月の米雇用者数は予想外の6,000人減、ドル円は160円台半ばに小幅円高　来週9日のFOMCに注目"
  ],
  "markets": [
   {
-   "chg": "+977.17 (+1.61%)",
-   "dir": 1,
+   "chg": "-1,665.17 (-2.70%)",
+   "dir": -1,
    "name": "日経平均",
-   "note": "12/3終値",
-   "value": "61,609.90"
+   "note": "12/4終値（7営業日ぶり反落）",
+   "value": "59,944.73"
   },
   {
-   "chg": "-2.94 (-0.04%)",
+   "chg": "約-110 (-1.48%)",
    "dir": -1,
    "name": "S&P500",
-   "note": "12/2終値（12/3の終値は未確認。引け前はダウ130ドル前後安）",
-   "value": "7,401.26"
+   "note": "12/4終値（ナスダック-2.37%、ダウ-0.78%）",
+   "value": "7,296.51"
   },
   {
    "chg": "取得できず",
    "dir": 0,
    "name": "FANG+",
-   "note": "直近の終値を確認できず",
+   "note": "直近の終値を確認できず（ナスダック大幅安から下落の可能性が高い）",
    "value": "—"
   },
   {
-   "chg": "前日朝比 約-0.1円 (-0.1%)（小幅円高）",
+   "chg": "前日朝比 約-0.2円 (-0.1%)（小幅円高）",
    "dir": -1,
    "name": "ドル円",
-   "note": "12/3 NY市場（160.26〜160.96円、日中は一時161円台半ば）",
-   "value": "160円70銭前後"
+   "note": "12/4 NY午前（雇用統計後に160.45円まで下落）",
+   "value": "160円40〜50銭前後"
   }
  ],
  "picks": [
-  "20261204-nvda10q",
-  "20261204-nikkei",
-  "20261204-jorudan"
+  "20261205-yamabuki",
+  "20261205-nvda10q",
+  "20261205-nikkei"
  ],
  "items": [
   {
-   "id": "20261204-nikkei",
+   "id": "20261205-nikkei",
    "cat": "経済・市場",
    "imp": 3,
-   "title": "日経平均は977円高の6万1,609円、6日続伸で一時1,100円超の上げ",
+   "title": "日経平均は1,665円安の5万9,944円、7日ぶり急反落で6万円を割り込む",
    "summary": "",
-   "url": "https://finance.yahoo.co.jp/news/detail/771023ce46039ac91fafa3b7b3bb5d5ee57d584d",
-   "source": "株探ニュース（Yahoo!ファイナンス）"
+   "url": "https://www.oanda.jp/lab-education/market_news/20261204_nikkei_60000_drop/",
+   "source": "OANDA証券"
   },
   {
-   "id": "20261204-usstocks",
+   "id": "20261205-usstocks",
    "cat": "経済・市場",
-   "imp": 2,
-   "title": "米国株はダウが8日ぶり反落、暗号技術への不安で暗号資産関連株が急落",
-   "summary": "",
-   "url": "https://finance.biggo.jp/news/00e7ddb7-9e76-4dbf-a87b-5f07a7e2592d",
-   "source": "BigGo ファイナンス"
-  },
-  {
-   "id": "20261204-bitcoin",
-   "cat": "経済・市場",
-   "imp": 2,
-   "title": "ビットコインが一時14%超の急落、5万1,000ドル台で2年ぶりの安値",
-   "summary": "",
-   "url": "https://finance.biggo.jp/news/86b18257-adc8-4c50-9533-06f50d11fce4",
-   "source": "BigGo ファイナンス"
-  },
-  {
-   "id": "20261204-katayama",
-   "cat": "為替・金利",
    "imp": 3,
-   "title": "片山財務相とベッセント長官がオンライン会談、ドル円は一時161円台半ばで約4カ月ぶりの円安",
+   "title": "米国株は3指数とも下落、ナスダックは2.37%安　AI関連に売り",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
-   "source": "NHK"
+   "url": "https://jp.bloomingbit.io/feed/news/125936",
+   "source": "Bloomingbit"
   },
   {
-   "id": "20261204-usrates",
-   "cat": "為替・金利",
-   "imp": 2,
-   "title": "米ISM非製造業指数が予想を上回り、米10年債利回りは5.07%台　来週のFRB利上げ観測が続く",
-   "summary": "",
-   "url": "https://www.zaikei.co.jp/article/20261204/880477.html",
-   "source": "財経新聞（NY為替概況）"
-  },
-  {
-   "id": "20261204-pqc",
+   "id": "20261205-openai",
    "cat": "AI・テック",
    "imp": 3,
-   "title": "NSAと米AI・テック8社、耐量子暗号への早期移行を呼びかけ　AIによる暗号解読への警戒が高まる",
+   "title": "オープンAIの売上が社内目標を約2割下回ると報道、世界でAI株が売られる",
    "summary": "",
-   "url": "https://www.coindesk.com/ja/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+   "url": "https://www.coindesk.com/ja/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
    "source": "CoinDesk Japan"
   },
   {
-   "id": "20261204-chinachips",
-   "cat": "AI・テック",
-   "imp": 2,
-   "title": "テンセントなど中国テック大手、来年のエヌビディア向け予算の一部を国産半導体へ",
-   "summary": "",
-   "url": "https://www.zaikei.co.jp/article/20261203/880348.html",
-   "source": "財経新聞"
-  },
-  {
-   "id": "20261204-nvidia",
+   "id": "20261205-softbank",
    "cat": "企業",
    "imp": 2,
-   "title": "エヌビディアのフアンCEO、上院銀行委員会で輸出規制めぐり証言　株価の下落が続く",
+   "title": "ソフトバンクG、一時15%高から急落　アンソロピックのナスダック100入りで買われた後、オープンAI報道で売られる",
    "summary": "",
-   "url": "https://finance.biggo.jp/news/00e7ddb7-9e76-4dbf-a87b-5f07a7e2592d",
-   "source": "BigGo ファイナンス"
+   "url": "https://coinotaku.com/news/articles/257930",
+   "source": "コインオタク"
   },
   {
-   "id": "20261204-softbank",
-   "cat": "企業",
-   "imp": 2,
-   "title": "ソフトバンクGが約9%高、アンソロピック株の急伸でAI株への警戒が和らぐ",
-   "summary": "",
-   "url": "https://www.bloomberg.com/jp/news/articles/2026-12-03/TPFUVDT96OSN00?srnd=jp-stocks",
-   "source": "Bloomberg"
-  },
-  {
-   "id": "20261204-nvda10q",
+   "id": "20261205-yamabuki",
    "cat": "会計・監査",
    "imp": 3,
-   "title": "エヌビディアの10-Q、提出期限はきょう　SECが会計処理を調べていると報道",
+   "title": "金融庁、監査法人やまぶきに新規契約受注の6カ月停止と業務改善命令　社員2人は業務停止3カ月",
    "summary": "",
-   "url": "https://www.kucoin.com/ja/news/insight/NVDA/6b104b0e2a075d00075af98a",
-   "source": "KuCoin ニュース"
-  },
-  {
-   "id": "20261204-jorudan",
-   "cat": "会計・監査",
-   "imp": 2,
-   "title": "ジョルダン、監査報酬の上昇を理由に監査人をHLB ESネクストからOAG監査法人へ交代",
-   "summary": "",
-   "url": "https://kaikeinews.hatenablog.com/entry/2026/12/02/232032",
-   "source": "会計ニュース・コレクター"
-  },
-  {
-   "id": "20261204-fsawg",
-   "cat": "会計・監査",
-   "imp": 1,
-   "title": "金融審の成長企業への資金供給WG、きょう報告案を討議",
-   "summary": "",
-   "url": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261204.html",
+   "url": "https://www.fsa.go.jp/news/r8/sonota/20261204-1/20261204.html",
    "source": "金融庁"
   },
   {
-   "id": "20261204-diet",
+   "id": "20261205-nvda10q",
+   "cat": "会計・監査",
+   "imp": 3,
+   "title": "エヌビディア、10-Qの提出を延期と報道　株価は一時約8%安",
+   "summary": "",
+   "url": "https://www.zaikei.co.jp/article/20261204/880701.html",
+   "source": "財経新聞"
+  },
+  {
+   "id": "20261205-uspayrolls",
+   "cat": "為替・金利",
+   "imp": 3,
+   "title": "11月の米雇用者数は予想外の6,000人減、失業率は4.0%に低下",
+   "summary": "",
+   "url": "https://www.zaikei.co.jp/article/20261204/880692.html",
+   "source": "財経新聞"
+  },
+  {
+   "id": "20261205-usdjpy",
+   "cat": "為替・金利",
+   "imp": 2,
+   "title": "ドル円は160円台半ばに小幅円高、来週9日のFOMCでは利上げがほぼ確実との見方",
+   "summary": "",
+   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026120401001937/",
+   "source": "共同通信（OANDA証券掲載）"
+  },
+  {
+   "id": "20261205-kadoya",
+   "cat": "企業",
+   "imp": 1,
+   "title": "かどや製油が反発、インテグラルがTOB価格を3,210円に引き上げ",
+   "summary": "",
+   "url": "https://shikiho.toyokeizai.net/news/0/966753",
+   "source": "会社四季報オンライン"
+  },
+  {
+   "id": "20261205-shohizei",
    "cat": "政治",
    "imp": 2,
-   "title": "国会会期末へ、野党は消費税減税と定数削減の並行審議を認めず　会期延長の見方も",
+   "title": "消費税減税法案、参院で7日に首相出席の質疑へ　会期末は12日",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86032",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86201",
    "source": "NHK"
   },
   {
-   "id": "20261204-kyiv",
+   "id": "20261205-sarov",
    "cat": "国際",
    "imp": 2,
-   "title": "ロシア軍の攻撃が続き、キーウの国立歌劇場付近にも無人機の破片",
+   "title": "ロシアの核関連施設で爆発・火災、5人死亡",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85386",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86536",
    "source": "NHK"
   },
   {
-   "id": "20261204-chinapatrol",
+   "id": "20261205-kyiv",
    "cat": "国際",
    "imp": 1,
-   "title": "中国軍が東シナ海上空でパトロール、「日本の挑発への対応」と主張",
+   "title": "ロシア軍がキーウやクレメンチュクを攻撃、計4人死亡",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85979",
-   "source": "NHK"
+   "url": "https://www.ukrinform.jp/rubric-ato/4191878-kiuhenoroshia-junno-dan-daomisairu-gong-jisi-zheming-fu-shang-zheming.html",
+   "source": "ウクルインフォルム"
   },
   {
-   "id": "20261204-tsukahara",
-   "cat": "スポーツ",
-   "imp": 2,
-   "title": "「月面宙返り」の塚原光男さんが死去、78歳　五輪で金メダル5個",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85840",
-   "source": "NHK"
-  },
-  {
-   "id": "20261204-mlb",
+   "id": "20261205-tabletennis",
    "cat": "スポーツ",
    "imp": 1,
-   "title": "大リーグが労使協定の合意に至らずロックアウトへ、選手会「ファンは野球を求めている」",
+   "title": "卓球混合団体W杯、日本は1次リーグ9戦全勝　準決勝は韓国と対戦",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85383",
-   "source": "NHK"
+   "url": "https://www.niigata-nippo.co.jp/articles/-/955519",
+   "source": "新潟日報（共同）"
   },
   {
-   "id": "20261204-minamata",
+   "id": "20261205-gpf",
+   "cat": "スポーツ",
+   "imp": 1,
+   "title": "フィギュアGPファイナルは10日から重慶で、日本からは女子3人など出場",
+   "summary": "",
+   "url": "https://nozanoza-note.com/gpfinal2026/",
+   "source": "nozanoza-note"
+  },
+  {
+   "id": "20261205-rain",
    "cat": "社会",
    "imp": 2,
-   "title": "水俣病の認定を求めた訴訟、最高裁が上告退け原告側の敗訴が確定",
+   "title": "日曜から月曜にかけて季節外れの大雨のおそれ、西日本から東日本で",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85932",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86533",
    "source": "NHK"
   },
   {
-   "id": "20261204-license",
+   "id": "20261205-fujiidera",
    "cat": "社会",
    "imp": 1,
-   "title": "更新時に回収した免許証の個人情報を捜査に流用、新たに10府県警でも判明",
+   "title": "大阪・藤井寺市で長屋が焼ける火事、けが人なし",
    "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85432",
-   "source": "NHK"
-  },
-  {
-   "id": "20261204-gasoline",
-   "cat": "社会",
-   "imp": 1,
-   "title": "ガソリン価格への補助、3日から段階的に縮小　12月中に5円分",
-   "summary": "",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85335",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86419",
    "source": "NHK"
   }
  ],
