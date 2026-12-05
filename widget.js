@@ -64,11 +64,12 @@ function marketRow(w, markets, count) {
     const s = row.addStack();
     s.layoutVertically();
     text(s, m.name, 10, C.sub);
-    text(s, m.value, 14, C.ink, "bold");
+    // 前回値を引き継いだ指標は薄く表示
+    text(s, m.value, 14, m.stale ? C.sub : C.ink, "bold");
     const arrow = m.dir > 0 ? "▲" : m.dir < 0 ? "▼" : "";
     // 変化率だけ短く表示（"(+2.87%)" → "+2.87%"）
     const pct = (m.chg.match(/[+−-]?\d+(\.\d+)?%/) || [m.chg])[0];
-    text(s, arrow + pct, 10, m.dir > 0 ? C.up : m.dir < 0 ? C.down : C.sub, "semibold");
+    text(s, arrow + pct, 10, m.stale ? C.sub : m.dir > 0 ? C.up : m.dir < 0 ? C.down : C.sub, "semibold");
   });
 }
 
